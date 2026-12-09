@@ -34,7 +34,7 @@
         >
         <nav aria-label="Main navigation">
           <a href="#about">About</a><a href="#experience">Experience</a
-          ><a href="#pub">Publications</a><a href="#education">Education</a
+          ><a href="#education">Education</a><a href="#pub">Publications</a
           ><a href="#projects">Projects</a><a href="#skills">Skills</a
           ><a class="nav-contact" href="#contact"
             >Get in touch
@@ -208,10 +208,58 @@
           </article>
         </div>
       </section>
+      <section
+        class="section container"
+        id="education"
+        aria-labelledby="education-title"
+      >
+        <div class="section-label">
+          <span>03 / EDUCATION</span>
+          <h2 id="education-title">
+            Academic<br />
+            background
+          </h2>
+        </div>
+        <div class="section-body timeline">
+          <article class="timeline-entry">
+            <p class="entry-date">02-Oct-2023 — 19-Feb-2026</p>
+            <div>
+              <h3>M.Sc. in Computer Science</h3>
+              <p class="entry-meta">University of Urbino 'Carlo Bo'</p>
+              <p>Curriculum: Artificial Intelligence</p>
+              <p>
+                Thesis: Machine Unlearning applied to Time Series and Human
+                Activity Recognition
+              </p>
+              <p>Grade: 110/110 cum Laude</p>
+            </div>
+          </article>
+          <article class="timeline-entry">
+            <p class="entry-date">28-Sep-2020 — 21-Sep-2023</p>
+            <div>
+              <h3>B.Sc. in Computer Science</h3>
+              <p class="entry-meta">University of Urbino 'Carlo Bo'</p>
+              <p>Curriculum: Signal Processing</p>
+              <p>
+                Thesis: Impact of feature selection on pattern identification in
+                handwashing
+              </p>
+              <p>Grade: 108/110</p>
+            </div>
+          </article>
+          <article class="timeline-entry">
+            <p class="entry-date">10-Sep-2013 — 20-Jul-2018</p>
+            <div>
+              <h3>Scientific High School Diploma</h3>
+              <p class="entry-meta">High School L. da Penne - M. dei Fiori</p>
+            </div>
+          </article>
+        </div>
+      </section>
       <div class="research-band">
         <section class="section container" id="pub" aria-labelledby="pub-title">
           <div class="section-label">
-            <span>03 / RESEARCH</span>
+            <span>04 / RESEARCH</span>
             <h2 id="pub-title">Publications</h2>
             <p>
               Work on wearable sensors, activity recognition and efficient AI.
@@ -332,54 +380,7 @@
           </div>
         </section>
       </div>
-      <section
-        class="section container"
-        id="education"
-        aria-labelledby="education-title"
-      >
-        <div class="section-label">
-          <span>04 / EDUCATION</span>
-          <h2 id="education-title">
-            Academic<br />
-            background
-          </h2>
-        </div>
-        <div class="section-body timeline">
-          <article class="timeline-entry">
-            <p class="entry-date">02-Oct-2023 — 19-Feb-2026</p>
-            <div>
-              <h3>M.Sc. in Computer Science</h3>
-              <p class="entry-meta">University of Urbino 'Carlo Bo'</p>
-              <p>Curriculum: Artificial Intelligence</p>
-              <p>
-                Thesis: Machine Unlearning applied to Time Series and Human
-                Activity Recognition
-              </p>
-              <p>Grade: 110/110 cum Laude</p>
-            </div>
-          </article>
-          <article class="timeline-entry">
-            <p class="entry-date">28-Sep-2020 — 21-Sep-2023</p>
-            <div>
-              <h3>B.Sc. in Computer Science</h3>
-              <p class="entry-meta">University of Urbino 'Carlo Bo'</p>
-              <p>Curriculum: Signal Processing</p>
-              <p>
-                Thesis: Impact of feature selection on pattern identification in
-                handwashing
-              </p>
-              <p>Grade: 108/110</p>
-            </div>
-          </article>
-          <article class="timeline-entry">
-            <p class="entry-date">10-Sep-2013 — 20-Jul-2018</p>
-            <div>
-              <h3>Scientific High School Diploma</h3>
-              <p class="entry-meta">High School L. da Penne - M. dei Fiori</p>
-            </div>
-          </article>
-        </div>
-      </section>
+
       <section
         class="section container projects-section"
         id="projects"
@@ -425,6 +426,29 @@
             aria-label="Projects, scroll horizontally"
             tabindex="0"
           >
+            <article class="project-card">
+              <p class="project-category">DATA ANALYSIS &amp; PREPROCESSING</p>
+              <h3>Public Dataset Lab</h3>
+              <p class="project-description">
+                Reproducible workflows for exploring and preprocessing public
+                datasets. Includes a human activity recognition study using HAPT
+                smartphone sensor data, with notebooks, visualisations and
+                shared data-loading and analysis code.
+              </p>
+              <ul class="project-tags" aria-label="Technologies">
+                <li>Python</li>
+                <li>NumPy</li>
+                <li>Matplotlib</li>
+                <li>Jupyter</li>
+              </ul>
+              <a
+                class="project-repo"
+                href="https://github.com/SusaPrt/Public-Dataset-Lab"
+                aria-label="View Public Dataset Lab on GitHub"
+                >View repository
+                <span class="external-arrow" aria-hidden="true">↗</span></a
+              >
+            </article>
             <article class="project-card">
               <p class="project-category">CONVERSATIONAL AI</p>
               <h3>Hypertension chatbot</h3>
